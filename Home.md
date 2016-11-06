@@ -1,10 +1,10 @@
 Welcome to the bare_bcbio wiki!
 
 
-/data/usertest$ docker run -it 
--v /data/input/:/data/input/ 
--v /data/ops/:/data/ops/ 
--v /home/ubuntu/GATK/GenomeAnalysisTK-3.6.tar.bz2:/home/ubuntu/GATK/GenomeAnalysisTK-3.6.tar.bz2 
+    /data/usertest$ docker run -it 
+    -v /data/input/:/data/input/ 
+    -v /data/ops/:/data/ops/ 
+    -v /home/ubuntu/GATK/GenomeAnalysisTK-3.6.tar.bz2:/home/ubuntu/GATK/GenomeAnalysisTK-3.6.tar.bz2 
 -v /reference/data/:/reference/data/ 
 -v $(pwd):$(pwd) 
 -w $(pwd) 
