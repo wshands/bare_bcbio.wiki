@@ -29,6 +29,7 @@ Sample command line to run somatic variant calling:
 ```
 Use the Docker '-u' switch with your user id and group id to enable the container to run as the current user. One way to do this is to use the argument:
     $(grep $USER /etc/passwd | cut -d: -f3,4)
+
 E.G. '-u $(grep $USER /etc/passwd | cut -d: -f3,4)'
 
 If the current user also is the owner of the current working directory this will allow the container to write to the working directory (which is set using the '-w' switch).
