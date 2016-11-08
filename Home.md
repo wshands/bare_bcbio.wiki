@@ -1,5 +1,6 @@
 
 Sample command line to run somatic variant calling: 
+```
     docker run -it 
     -v /data/input/:/data/input/ 
     -v /data/ops/:/data/ops/ 
@@ -20,8 +21,9 @@ Sample command line to run somatic variant calling:
     -c 24 
     -d /reference/data/ 
     > out
+```
 
-
+```
 docker run -it quay.io/wshands/bare_bcbio UCSCbcbioTool.py --help
 usage: UCSCbcbioTool.py [-h] [-t TUMOR_INPUT] [-n NORMAL_GERMLINE_INPUT]
                         [-c NUM_CORES] -g GATK_FILE
@@ -69,4 +71,4 @@ optional arguments:
   -o OUTPUT_DIR, --output_dir OUTPUT_DIR
                         Directory where output files should be written.
                         Default is <cwd>/final
-
+```
