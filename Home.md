@@ -1,4 +1,4 @@
-This container implements a somatic variant calling and germline variant calling pipeline. See the somatic variant calling pipeline described in the bcbio documentation at:
+This container implements a somatic variant calling and germline variant calling pipeline run internally by bcbio. See the somatic variant calling pipeline described in the bcbio documentation at:
 http://bcbio-nextgen.readthedocs.io/en/latest/contents/testing.html#cancer-tumor-normal
 
 IF CWLTOOL OR DOCKSTORE IS USED TO RUN THE CONTAINER SET THE HOST ENVIRONMENT VARIABLE 'TMPDIR' TO A DIRECTORY WITH ENOUGH SPACE TO ACCOMODATE VERY LARGE FILES
