@@ -32,23 +32,30 @@ The work directory, where temp files will be created, specified by -w, must be "
 Additionally, the path to all input files or data locations must be "mirror mounted" with a -v switch.
 
 Use the Docker '-u' switch with your user id and group id to enable the container to run as the current user. One way to do this is to use the argument:
+```
     $(grep $USER /etc/passwd | cut -d: -f3,4)
-
+```
 E.G. '-u $(grep $USER /etc/passwd | cut -d: -f3,4)'
 
 If the current user also is the owner of the current working directory this will allow the container to write to the working directory (which is set using the '-w' switch).
 
 You may do structural variant calling at the same time as either somatic or germ-line small variant calling by specifying both on the command line with the -W switch, e.g.:
+```
     ...
     -W somatic-variant-calling 
     -W structural-variant-calling 
     ...
-
+```
 You may point to an empty directory where bcbio reference data is located or where it should be downloaded when the container is run with the -d switch, or you may point to a tar ball of the bcbio reference data which will be un-tarred in the current working directory with the -t switch, e.g.
+```
     -d /reference/data/empty/dir/
+```
 or
+```
     -d /reference/data/already/downloaded/
+```
 or
+```
     -t /reference/data/tar/ball/file.tar
 ```
 Help output for python script inside container:
