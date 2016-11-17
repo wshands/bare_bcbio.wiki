@@ -31,12 +31,10 @@ The work directory, where temp files will be created, specified by -w, must be "
 
 Additionally, the path to all input files or data locations must be "mirror mounted" with a -v switch.
 
-Use the Docker '-u' switch with your user id and group id to enable the container to run as the current user. One way to do this is to use the argument:
+Use the Docker '-u' switch with your user id and group id to enable the container to run as the current user. One way to do this is to use the argument $(grep $USER /etc/passwd | cut -d: -f3,4) like this:
 ```
-    $(grep $USER /etc/passwd | cut -d: -f3,4)
+    -u $(grep $USER /etc/passwd | cut -d: -f3,4)
 ```
-E.G. '-u $(grep $USER /etc/passwd | cut -d: -f3,4)'
-
 If the current user also is the owner of the current working directory this will allow the container to write to the working directory (which is set using the '-w' switch).
 
 You may do structural variant calling at the same time as either somatic or germ-line small variant calling by specifying both on the command line with the -W switch, e.g.:
