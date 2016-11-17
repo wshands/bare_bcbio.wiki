@@ -44,7 +44,7 @@ You may do structural variant calling at the same time as either somatic or germ
     -W structural-variant-calling 
     ...
 ```
-You may point to an empty directory where bcbio reference data is located or where it should be downloaded when the container is run with the -d switch, or you may point to a tar ball of the bcbio reference data which will be un-tarred in the current working directory with the -t switch, e.g.
+You may point to a directory where bcbio reference data is located, or an empty directory where it will be downloaded, with the -d switch, or you may point to a tar ball of the bcbio reference data which will be un-tarred in the current working directory with the -t switch, e.g.
 ```
     -d /reference/data/empty/dir/
 ```
