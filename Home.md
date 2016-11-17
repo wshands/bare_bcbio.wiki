@@ -59,7 +59,7 @@ or
     -t /reference/data/tar/ball/file.tar
 ```
 Help output for python script inside container:
-
+```
 docker run -it quay.io/wshands/bare_bcbio UCSCbcbioTool.py --help
 usage: UCSCbcbioTool.py [-h] [-t TUMOR_INPUT] [-n NORMAL_GERMLINE_INPUT]
                         [-c NUM_CORES] -g GATK_FILE
