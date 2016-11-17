@@ -4,7 +4,7 @@ http://bcbio-nextgen.readthedocs.io/en/latest/contents/testing.html#cancer-tumor
 IF CWLTOOL OR DOCKSTORE IS USED TO RUN THE CONTAINER SET THE HOST ENVIRONMENT VARIABLE 'TMPDIR' TO A DIRECTORY WITH ENOUGH SPACE TO ACCOMODATE VERY LARGE FILES
 
 
-Sample command line to run somatic variant calling: 
+Sample command line to run somatic variant calling using the docker run command: 
 ```
     docker run -it 
     -v /data/input/:/data/input/ 
