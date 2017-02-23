@@ -70,13 +70,17 @@ Script to run the bcbio Docker container
 optional arguments:
   -h, --help            show this help message and exit
   -t TUMOR_INPUT, --tumor_input TUMOR_INPUT
-                        Input file(s) for processing. Multiple path/file names
-                        can be provided separated by spaces. These could
-                        correspond fastq files for tumor paired end reads.
+                        Input file(s) for processing. Up to two of these
+                        switches with path/file names can be provided. E.g
+                        fastq files for tumor paired end reads. The order of
+                        read pairs should correspond to the order of normal
+                        germline pairs
   -n NORMAL_GERMLINE_INPUT, --normal_germline_input NORMAL_GERMLINE_INPUT
-                        Input file(s) for processing. Multiple path/file names
-                        can be provided separated by spaces. These could
-                        correspond fastq files for normal paired end reads.
+                        Input file(s) for processing. Up to two of these
+                        switches with path/file names can be provided. E.g
+                        fastq files for normal paired end reads. The order of
+                        read pairs should correspond to the order of tumor
+                        pairs
   -c NUM_CORES, --num_cores NUM_CORES
                         number of cores to use for processing.
   -g GATK_FILE, --GATK_file GATK_FILE
@@ -105,4 +109,6 @@ optional arguments:
   -o OUTPUT_DIR, --output_dir OUTPUT_DIR
                         Directory where output files should be written.
                         Default is <cwd>/final
+
+
 ```
